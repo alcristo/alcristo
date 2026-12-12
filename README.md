@@ -57,6 +57,7 @@ Here are some projects I've worked on, primarily as part of my software engineer
 
 | Project | Description |
 | --- | --- |
+| **RAG against the machine** | A Retrieval-Augmented Generation pipeline using lexical and semantic search, with a small HTTP API integration |
 | **Call Me Maybe** | Implementation of function calling for local language models using constrained decoding, without relying on advanced PyTorch functionality. |
 | **Fly-in** | Graph-based pathfinding for multiple agents, featuring terminal visualization and Pygame animation. |
 | **A-Maze-ing** | Maze generation and parsing, including pathfinding algorithms and terminal-based visualization. |
