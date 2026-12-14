@@ -109,7 +109,7 @@ I'm particularly interested in exploring:
 I'm always interested in exchanging knowledge, discussing technical topics, and connecting with people who enjoy learning and building things.
 
 - **GitHub:** [github.com/alcristo](github.com/alcristo)
-- **LinkedIn:** [www.linkedin.com/in/álvaro-cristóbal-509040449](https://www.linkedin.com/in/%C3%A1lvaro-crist%C3%B3bal-olalla-509040449/)
+- **LinkedIn:** [https://www.linkedin.com/in/%C3%A1lvaro-crist%C3%B3bal-olalla-509040449/](https://www.linkedin.com/in/%C3%A1lvaro-crist%C3%B3bal-olalla-509040449/)
 - **Email:** alcristo@student.42madrid.com
 
 ---
